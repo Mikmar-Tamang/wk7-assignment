@@ -1,0 +1,5 @@
+create task (Post): http://localhost:5000/api/tasks
+view all tasks (Get): http://localhost:5000/api/tasks
+view one task (Get): http://localhost:5000/api/tasks/:id
+update task (Patch): http://localhost:5000/api/tasks/:id
+delete task (Delete): http://localhost:5000/api/tasks/:id 
